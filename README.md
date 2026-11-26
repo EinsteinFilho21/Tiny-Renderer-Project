@@ -1,8 +1,12 @@
 # Tiny-Renderer-Project
 
-This project was based on 'TinyRenderer' by Dmitry V. Sokolov
-The original project can be found on https://github.com/ssloy/tinyrenderer 
+My project is a software 3D renderer in C++, based on
+[TinyRenderer](https://github.com/ssloy/tinyrenderer) by Dmitry V. Sokolov.
 
+## Third-party code
 
---> tgaimage.h and tgaimage.cpp are files which my project is dependent on. 
-    They were not designed by me and do not count towards the class structure assignment.
+- tgaimage.h and tgaimage.cpp are from the TinyRenderer repository.
+  They were not written by me and are included as a dependency.
+
+## Class diagram
+
