@@ -16,5 +16,5 @@ class Line {
         TGAColor getLineColor();
     
         //Draws straight lines between point A and B and creates a line object
-        Line(int ax, int bx, TGAColor color);
+        Line(Vertex pointA, Vertex pointB, TGAColor color);
 };
